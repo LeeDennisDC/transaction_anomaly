@@ -1,0 +1,87 @@
+{
+  "config": {
+    "dataset": "synthetic; not actual financial transactions",
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "train_normal": 2000,
+    "validation_normal": 1000,
+    "test_normal": 1900,
+    "test_anomalous": 100,
+    "validation_fpr_target": 0.05
+  },
+  "environment": {
+    "python": "3.10.11",
+    "numpy": "1.26.4",
+    "scikit-learn": "1.5.2",
+    "matplotlib": "3.9.2"
+  },
+  "summary": {
+    "max_zscore": {
+      "average_precision": {
+        "mean": 0.7799659501873072,
+        "std": 0.020946263464897693,
+        "n": 3
+      },
+      "roc_auc": {
+        "mean": 0.9673877192982457,
+        "std": 0.004124284169867471,
+        "n": 3
+      },
+      "precision": {
+        "mean": 0.4380627162737892,
+        "std": 0.04005264397601769,
+        "n": 3
+      },
+      "recall": {
+        "mean": 0.8266666666666667,
+        "std": 0.012472191289246433,
+        "n": 3
+      },
+      "false_positive_rate": {
+        "mean": 0.056491228070175446,
+        "std": 0.007985829246835817,
+        "n": 3
+      },
+      "threshold": {
+        "mean": 2.4320545279611623,
+        "std": 0.06392196371357668,
+        "n": 3
+      }
+    },
+    "isolation_forest": {
+      "average_precision": {
+        "mean": 0.38806794054723937,
+        "std": 0.0282005346723283,
+        "n": 3
+      },
+      "roc_auc": {
+        "mean": 0.937282456140351,
+        "std": 0.00392656584814303,
+        "n": 3
+      },
+      "precision": {
+        "mean": 0.34319363447831347,
+        "std": 0.02477691021046824,
+        "n": 3
+      },
+      "recall": {
+        "mean": 0.54,
+        "std": 0.0374165738677394,
+        "n": 3
+      },
+      "false_positive_rate": {
+        "mean": 0.05456140350877193,
+        "std": 0.004472824134730513,
+        "n": 3
+      },
+      "threshold": {
+        "mean": 0.5588506512968886,
+        "std": 0.00475275148867537,
+        "n": 3
+      }
+    }
+  }
+}
